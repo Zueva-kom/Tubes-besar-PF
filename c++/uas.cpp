@@ -3,7 +3,7 @@
 
 using namespace std;
 
-const int N = 2000000;
+const int N = 20000000;
 
 bool Prima[N+1];
 
